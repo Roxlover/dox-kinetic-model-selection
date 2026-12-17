@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article."
+title: "How reliable is kinetic model selection for drug release data? Analysis code"
+authors:
+  - family-names: Soyat
+    given-names: Sıla Nur
+  - family-names: Demirel Topel
+    given-names: Seda
+license: MIT

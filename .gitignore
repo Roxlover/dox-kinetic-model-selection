@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+reports/tables/
+reports/figures/
+reports/measurement_uncertainty_primary/
+data/raw/
+data/external/
+# benchmark outputs are regenerated; the two derived inputs are tracked
+reports/benchmark/*.csv
+!reports/benchmark/benchmark_long.csv
+!reports/benchmark/heredia_study_dois.csv
+
+# derived Dox case-study data: not distributed (redistribution permission not obtained)
+data/interim/
